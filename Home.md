@@ -1,1 +1,2 @@
-Welcome to the 60ASO-UX-ECOMMERCE wiki!
+ARQUITETURA DA ESCOLHA (UX, DESIGN THINKING E MODERN WEB)
+Case Plataforma de E-Commerce
